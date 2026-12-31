@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">
+  <rect width="960" height="600" fill="#f6f8fb"/>
+  <rect x="0" y="0" width="960" height="56" fill="#ffffff"/>
+  <line x1="0" y1="56" x2="960" y2="56" stroke="#cbd5e1"/>
+  <rect x="20" y="16" width="150" height="24" rx="6" fill="#ccfbf1"/>
+  <text x="32" y="33" font-size="13" fill="#0f766e" font-weight="bold">栖枝 · 创客社区</text>
+  <text x="470" y="33" font-size="12" fill="#94a3b8">搜索标题 / 正文 / 标签  [/]</text>
+  <rect x="450" y="12" width="280" height="32" rx="8" fill="#f6f8fb" stroke="#cbd5e1"/>
+  <rect x="748" y="16" width="70" height="24" rx="6" fill="#0f766e"/>
+  <text x="760" y="33" font-size="12" fill="#ffffff">发起话题</text>
+  <rect x="830" y="16" width="50" height="24" rx="6" fill="#f6f8fb" stroke="#cbd5e1"/>
+  <text x="842" y="33" font-size="12" fill="#334155">审核台</text>
+  <text x="20" y="82" font-size="14" font-weight="bold" fill="#334155">首页 · 板块与话题列表</text>
+  
+  <rect x="20" y="96" width="200" height="480" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="36" y="124" font-size="12" font-weight="bold" fill="#94a3b8">板块</text>
+  <rect x="32" y="138" width="176" height="34" rx="8" fill="#ccfbf1"/><text x="44" y="160" font-size="13" fill="#0f766e">项目展示  ·  19</text><rect x="32" y="182" width="176" height="34" rx="8" fill="#f6f8fb"/><text x="44" y="204" font-size="13" fill="#334155">求助问答  ·  18</text><rect x="32" y="226" width="176" height="34" rx="8" fill="#f6f8fb"/><text x="44" y="248" font-size="13" fill="#334155">组件评测  ·  16</text><rect x="32" y="270" width="176" height="34" rx="8" fill="#f6f8fb"/><text x="44" y="292" font-size="13" fill="#334155">活动公告  ·  15</text>
+  <rect x="236" y="96" width="490" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="252" y="123" font-size="12" fill="#334155">标签筛选：[ESP32] [低功耗] [PCB]    排序：最新 | 最热 | 最多回复</text>
+  <rect x="236" y="152" width="490" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1"/><rect x="250" y="166" width="60" height="18" rx="4" fill="#ccfbf1"/><text x="258" y="179" font-size="10" fill="#0f766e">板块标签</text><text x="322" y="179" font-size="13" font-weight="bold" fill="#334155">话题标题（一行摘要）</text><text x="250" y="198" font-size="11" fill="#94a3b8">作者 · 发布时间 · 回复 3 · 赞 7 · 标签 ×2</text><rect x="236" y="222" width="490" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1"/><rect x="250" y="236" width="60" height="18" rx="4" fill="#ccfbf1"/><text x="258" y="249" font-size="10" fill="#0f766e">板块标签</text><text x="322" y="249" font-size="13" font-weight="bold" fill="#334155">话题标题（一行摘要）</text><text x="250" y="268" font-size="11" fill="#94a3b8">作者 · 发布时间 · 回复 3 · 赞 7 · 标签 ×2</text><rect x="236" y="292" width="490" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1"/><rect x="250" y="306" width="60" height="18" rx="4" fill="#ccfbf1"/><text x="258" y="319" font-size="10" fill="#0f766e">板块标签</text><text x="322" y="319" font-size="13" font-weight="bold" fill="#334155">话题标题（一行摘要）</text><text x="250" y="338" font-size="11" fill="#94a3b8">作者 · 发布时间 · 回复 3 · 赞 7 · 标签 ×2</text><rect x="236" y="362" width="490" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1"/><rect x="250" y="376" width="60" height="18" rx="4" fill="#ccfbf1"/><text x="258" y="389" font-size="10" fill="#0f766e">板块标签</text><text x="322" y="389" font-size="13" font-weight="bold" fill="#334155">话题标题（一行摘要）</text><text x="250" y="408" font-size="11" fill="#94a3b8">作者 · 发布时间 · 回复 3 · 赞 7 · 标签 ×2</text><rect x="236" y="432" width="490" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1"/><rect x="250" y="446" width="60" height="18" rx="4" fill="#ccfbf1"/><text x="258" y="459" font-size="10" fill="#0f766e">板块标签</text><text x="322" y="459" font-size="13" font-weight="bold" fill="#334155">话题标题（一行摘要）</text><text x="250" y="478" font-size="11" fill="#94a3b8">作者 · 发布时间 · 回复 3 · 赞 7 · 标签 ×2</text><rect x="236" y="502" width="490" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1"/><rect x="250" y="516" width="60" height="18" rx="4" fill="#ccfbf1"/><text x="258" y="529" font-size="10" fill="#0f766e">板块标签</text><text x="322" y="529" font-size="13" font-weight="bold" fill="#334155">话题标题（一行摘要）</text><text x="250" y="548" font-size="11" fill="#94a3b8">作者 · 发布时间 · 回复 3 · 赞 7 · 标签 ×2</text>
+  <rect x="740" y="96" width="200" height="220" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="756" y="124" font-size="12" font-weight="bold" fill="#334155">社区热度</text>
+  <text x="756" y="154" font-size="11" fill="#94a3b8">本周通过审核  17 帖</text>
+  <text x="756" y="180" font-size="11" fill="#94a3b8">待审队列  2 帖</text>
+  <text x="756" y="206" font-size="11" fill="#94a3b8">活跃贡献者  12 人</text>
+  <rect x="740" y="332" width="200" height="244" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="756" y="360" font-size="12" font-weight="bold" fill="#334155">数据备份</text>
+  <rect x="756" y="378" width="168" height="28" rx="6" fill="#ccfbf1"/>
+  <text x="778" y="396" font-size="11" fill="#0f766e">导出 JSON</text>
+  <rect x="756" y="416" width="168" height="28" rx="6" fill="#f6f8fb" stroke="#cbd5e1"/>
+  <text x="778" y="434" font-size="11" fill="#334155">导入 JSON</text>
+  <text x="756" y="470" font-size="10" fill="#94a3b8">主题：浅色 / 深色</text>
+
+</svg>

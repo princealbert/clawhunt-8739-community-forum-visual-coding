@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>栖枝 · 创客协作社区论坛</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Ctext x='16' y='21' font-size='13' text-anchor='middle' fill='white' font-family='sans-serif'%3EQZ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <a class="brand" href="#/home" aria-label="栖枝社区首页">
+      <span class="brand-mark" aria-hidden="true">QZ</span>
+      <span class="brand-text">栖枝 <small>创客协作社区</small></span>
+    </a>
+    <div class="search-wrap">
+      <label class="sr-only" for="search-input">搜索标题、正文或标签</label>
+      <input id="search-input" type="search" placeholder="搜索标题 / 正文 / 标签（按 / 聚焦）" autocomplete="off">
+      <span class="kbd" aria-hidden="true">/</span>
+    </div>
+    <div class="top-actions">
+      <button id="btn-new" class="btn btn-primary" type="button" title="发起话题 (n)">发起话题</button>
+      <button id="btn-mod" class="btn btn-ghost" type="button" hidden>审核台 <span id="mod-count" class="pill pill-warn">0</span></button>
+      <button id="btn-theme" class="btn btn-ghost" type="button" aria-label="切换深色或浅色主题">深色</button>
+      <label class="sr-only" for="identity-select">当前身份</label>
+      <select id="identity-select" title="切换当前身份（体验审核员与成员视角）" aria-label="当前身份"></select>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="col-left" aria-label="板块导航">
+      <section class="panel">
+        <h2 class="panel-title">板块</h2>
+        <nav id="board-nav" aria-label="板块列表"></nav>
+      </section>
+      <section class="panel">
+        <h2 class="panel-title">排序</h2>
+        <div id="sort-tabs" class="segmented" role="group" aria-label="话题排序">
+          <button type="button" data-sort="latest" class="active">最新</button>
+          <button type="button" data-sort="hot">最热</button>
+          <button type="button" data-sort="replies">最多回复</button>
+        </div>
+      </section>
+      <section class="panel">
+        <h2 class="panel-title">标签筛选</h2>
+        <div id="tag-filter" class="tag-cloud"></div>
+      </section>
+    </aside>
+
+    <main class="col-main" id="main" role="main" tabindex="-1">
+      <div class="view-head">
+        <div>
+          <h1 id="view-title">全部话题</h1>
+          <p id="view-subtitle" class="muted"></p>
+        </div>
+        <div id="view-actions"></div>
+      </div>
+      <div id="view-body"></div>
+      <div id="pager" class="pager" aria-label="分页"></div>
+    </main>
+
+    <aside class="col-right" aria-label="社区信息">
+      <section class="panel">
+        <h2 class="panel-title">社区数据</h2>
+        <dl id="stats" class="stats"></dl>
+      </section>
+      <section class="panel">
+        <h2 class="panel-title">徽章说明</h2>
+        <ul id="badge-legend" class="badge-legend"></ul>
+      </section>
+      <section class="panel">
+        <h2 class="panel-title">数据备份（R11）</h2>
+        <p class="muted small">导出全部论坛数据为 JSON，或从 JSON 还原；派生计数与信誉会同步重算。</p>
+        <div class="stack">
+          <button id="btn-export" class="btn btn-outline" type="button">导出 JSON</button>
+          <button id="btn-import" class="btn btn-outline" type="button">导入 JSON</button>
+          <input id="file-import" type="file" accept="application/json,.json" hidden>
+        </div>
+        <p id="backup-msg" class="small muted" role="status"></p>
+      </section>
+    </aside>
+  </div>
+
+  <div id="modal-root" class="modal-root" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
